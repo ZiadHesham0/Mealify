@@ -1,0 +1,43 @@
+body:has(.mode-icon input:checked) {
+    background-color: #202020;
+}
+
+:root:has(.mode-icon input:checked) {
+    --primary-hue: 35;
+    --primary-saturation: 72%;
+    --primary-lightness: 44%;
+    --light-hue: 0;
+    --light-saturation: 0%;
+    --light-lightness: 9%;
+    --color-default: #fff;
+    --color-secondary: #fff;
+    --color-tertiary: #9f9f9f;
+    --color-light-gray: #252525;
+}
+
+:root:has(.mode-icon input:checked) .mode-icon .dark {
+    display: none;
+}
+
+:root:has(.mode-icon input:checked) .mode-icon .light {
+    display: block;
+    color: var(--color-default);
+}
+
+
+body:has(.mode-icon input:checked) .navbar ul li a:hover {
+    color: #fff;
+}
+
+body:not(:has(:target)):has(.mode-icon input:checked) .home-link,
+body:has(#home:target):has(.mode-icon input:checked) .home-link,
+body:has(#chefs:target):has(.mode-icon input:checked) .chefs-link,
+body:has(#gallery:target):has(.mode-icon input:checked) .gallery-link,
+body:has(#contact:target):has(.mode-icon input:checked) .contact-link {
+    color: #fff !important;
+}
+
+
+body:has(.mode-icon input:checked) .chefs .container .item .item-img::before{
+    display: none;
+}
